@@ -1,4 +1,14 @@
-const apiKey = "acd47bf8919714a125b63e32508e08af";
+
+
+function WeatherApp(){
+
+this. apiKey = "acd47bf8919714a125b63e32508e08af";
+
+this.cityInput = document.getElementById("cityInput");
+this.searchBtn = document.getElementById("searchBtn");
+this.weatherDiv = document.getElementById("weather");
+
+}
 const button = document.getElementById("searchBtn");
 
 button.addEventListener("click", function(){
